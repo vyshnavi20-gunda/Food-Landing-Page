@@ -1,0 +1,10 @@
+.reviews {
+    padding: 100px 20px;
+    text-align: center;
+    background: #f5e6d0;
+}
+
+.reviews h1 {
+    font-size: 50px;
+    margin-bottom: 30px;
+}
